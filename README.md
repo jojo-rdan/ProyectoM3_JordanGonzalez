@@ -10,7 +10,7 @@
 | **2. Modelo relacional** | Python, 7 tablas, validación de PK/FK y diagrama ER | [Avance_2_Modelo_Relacional.ipynb](Avance_2/Avance_2_Modelo_Relacional.ipynb) · [modeloVentas.xlsx](Avance_2/modeloVentas.xlsx) |
 | **3. Dashboard** | DAX, visualizaciones, segmentadores, jerarquías y RLS simulado | [Avance_3_Dashboard_Interactivo.pbix](Avance_3/Avance_3_Dashboard_Interactivo.pbix) |
 
-> **Estado de publicación:** este README y la documentación ya están en GitHub; los archivos binarios **.pbix/.xlsx/.png** y el notebook deben incorporarse desde el paquete de entrega. Hasta que estén cargados, algunos vínculos anteriores no funcionarán.
+> **Estado de publicación:** los entregables de los tres avances (dos archivos `.pbix`, notebook, Excel, diagrama y documentación) están publicados en este repositorio y sus enlaces fueron verificados.
 
 ## Modelo de datos
 
