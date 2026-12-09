@@ -1,77 +1,71 @@
-# TechCore | Proyecto Integrador — Data Science, Módulo 3
+# TechCore — Proyecto Integrador | Módulo 3
 
-**Limpieza, modelado relacional y análisis comercial en Power BI.** Proyecto académico de DataVision Analytics para una cadena minorista ficticia de computadores y accesorios.
+**DataVision Analytics / TechCore** · Limpieza, modelado relacional y dashboard de ventas con Power BI y Python.
 
-## Estado y entregables
+## Entrega oficial
 
-| Avance | Trabajo | Archivo principal |
-|---|---|---|
-| **1. Limpieza** | Power Query: tipos, nulos, duplicados y normalización | [Avance_1_Limpieza_Transformacion.pbix](Avance_1/Avance_1_Limpieza_Transformacion.pbix) |
-| **2. Modelo relacional** | Python, 7 tablas, validación de PK/FK y diagrama ER | [Avance_2_Modelo_Relacional.ipynb](Avance_2/Avance_2_Modelo_Relacional.ipynb) · [modeloVentas.xlsx](Avance_2/modeloVentas.xlsx) |
-| **3. Dashboard** | DAX, visualizaciones, segmentadores, jerarquías y RLS simulado | [Avance_3_Dashboard_Interactivo.pbix](Avance_3/Avance_3_Dashboard_Interactivo.pbix) |
+**[Carpeta de Google Drive — ProyectoM3_JordanGonzalez](https://drive.google.com/drive/folders/1yGRaKQVSzCc27aWMtEXH5Pr3ASsNjCd6)**
 
-> **Estado de publicación:** los entregables de los tres avances (dos archivos `.pbix`, notebook, Excel, diagrama y documentación) están publicados en este repositorio y sus enlaces fueron verificados.
+El PDF de la consigna solicita **entregar el enlace de Drive**. Dentro de esa carpeta está `ProyectoVentas_JordanGonzalez/`, con las carpetas `Avances/` y `Documentacion/`.
 
-## Modelo de datos
-
-Siete tablas: **Facturas**, **DetalleFacturas**, **Productos**, **Clientes**, **Sucursales**, **Ciudades** y **Vendedores**.
-
-Relaciones uno-a-muchos (1:*), con dirección de filtro única:
-
-- Ciudades → Sucursales → Facturas → DetalleFacturas.
-- Clientes → Facturas; Vendedores → Facturas; Productos → DetalleFacturas.
-
-El diagrama detallado está en [Diagrama_ER_TechCore.png](Avance_2/Diagrama_ER_TechCore.png).
-
-## Resultados principales (sin filtros)
-
-| Indicador | Valor |
-|---|---:|
-| Facturas únicas | 30.000 |
-| Líneas de detalle | 60.059 |
-| Productos del catálogo | 40 |
-| Clientes identificados | 17.453 |
-| Unidades vendidas | 90.012 |
-| Ventas netas | 456.491.670.000 |
-| Ticket promedio | 15.216.389 |
-
-Las cifras representan **datos sintéticos**; la moneda no está especificada en el origen. Los descuentos se distribuyeron proporcionalmente entre líneas para evitar doble conteo. El dataset **no contiene costos de compra**, por lo que no se presenta un margen de utilidad real.
-
-## Dashboard y análisis
-
-El PBIX final incluye cuatro tarjetas KPI, evolución mensual de ventas, ventas por marca, mapa por ciudad, Top 10 de productos y cinco segmentadores (ciudad, marca, fecha, método de pago y rango de edad). Se configuraron jerarquías de fecha y ubicación y se preparó RLS de demostración con perfiles gerenciales. Los roles solo restringen usuarios reales cuando se publican y asignan en un entorno Power BI autorizado.
-
-**Hallazgos de referencia:** Lenovo destaca por facturación entre marcas; HP Spectre x360 figura entre los productos con mayor volumen; se venden cerca de **3 unidades por factura**. Los resultados cambian con los filtros y el RLS.
-
-## Estructura de la entrega
+### Estructura de la entrega en Google Drive
 
 ```text
-ProyectoM3_JordanGonzalez/
-├── Avance_1/
-│   └── Avance_1_Limpieza_Transformacion.pbix
-├── Avance_2/
-│   ├── Avance_2_Modelo_Relacional.ipynb
-│   ├── modeloVentas.xlsx
-│   └── Diagrama_ER_TechCore.png
-├── Avance_3/
-│   └── Avance_3_Dashboard_Interactivo.pbix
-├── Documentacion/
-│   ├── Resumen_Proyecto.md
-│   └── GUIA_ENTREGA.md
-├── .gitignore
-├── requirements.txt
-└── README.md
+ProyectoM3_JordanGonzalez/                # Carpeta a compartir
+└── ProyectoVentas_JordanGonzalez/
+    ├── Avances/
+    │   ├── Avance_1/
+    │   │   ├── Avance_1_Limpieza_Transformacion.pbix
+    │   │   ├── ventas.csv
+    │   │   └── ventasTransformed.csv
+    │   ├── Avance_2/
+    │   │   ├── Avance_2_Modelo_Relacional.ipynb
+    │   │   ├── modeloVentas.xlsx
+    │   │   └── Diagrama_ER_TechCore.png       # Evidencia adicional
+    │   └── Avance_3/
+    │       └── Avance_3_Dashboard_PowerBI.pbix
+    └── Documentacion/
+        ├── README.pdf
+        └── Conclusiones_Recomendaciones.pdf
 ```
 
-## Cómo abrirlo
+También se conserva una copia ZIP en la carpeta principal para facilitar la descarga. **La entrega válida es la estructura de carpetas**, no solamente el ZIP.
 
-1. **Avance #1:** abrir el PBIX con Power BI Desktop para inspeccionar los pasos de Power Query.
-2. **Avance #2:** abrir el notebook con Jupyter y, si se desea regenerar, proporcionar localmente el CSV limpio `ventasTransformed.csv` en `Datos/Avance_2/`. La ejecución genera `modeloVentas.xlsx`.
-3. **Avance #3:** abrir el PBIX final con Power BI Desktop. Las visualizaciones ya se apoyan en el modelo importado; **no es necesario actualizar fuentes** para ver los datos guardados. Si se actualizan, habrá que corregir en Power BI las rutas locales a Excel/CSV.
+## Archivos disponibles en GitHub
 
-Para recrear el entorno de Python: `python -m pip install -r requirements.txt`.
+Este repositorio es respaldo del proyecto y contiene los entregables principales bajo `Avances/`:
 
-**Documentación:** [Resumen técnico](Documentacion/Resumen_Proyecto.md) · [Guía de entrega](Documentacion/GUIA_ENTREGA.md).
+| Avance | Archivo |
+|---|---|
+| 1 · Limpieza de datos | [PBIX de Power Query](Avances/Avance_1/Avance_1_Limpieza_Transformacion.pbix) |
+| 2 · Python y modelo relacional | [Notebook](Avances/Avance_2/Avance_2_Modelo_Relacional.ipynb) · [Excel de siete tablas](Avances/Avance_2/modeloVentas.xlsx) · [Diagrama ER](Avances/Avance_2/Diagrama_ER_TechCore.png) |
+| 3 · Dashboard de Power BI | [PBIX final](Avances/Avance_3/Avance_3_Dashboard_PowerBI.pbix) |
 
----
-*Proyecto Integrador — Módulo 3 · Diciembre de 2026.*
+Los **CSV y documentos PDF exigidos por la consigna están en Google Drive**. La carpeta de Drive es la referencia completa para el docente.
+
+## Objetivo y métodos
+
+1. **Power Query:** importar `ventas.csv`, corregir tipos, nombres, nulos y duplicados, estandarizar marcas y ciudades; exportar `ventasTransformed.csv`.
+2. **Python:** transformar las ventas limpias en siete tablas relacionadas: Facturas, DetalleFacturas, Productos, Clientes, Sucursales, Ciudades y Vendedores. Validar integridad y exportar `modeloVentas.xlsx`.
+3. **Power BI:** crear indicadores DAX, mapa geográfico, marcas, evolución mensual, Top 10, filtros, jerarquías y roles RLS de demostración.
+
+### Indicadores de referencia
+
+| Indicador | Valor sin filtros |
+|---|---:|
+| Facturas | 30.000 |
+| Unidades vendidas | 90.012 |
+| Ventas netas | 456.491.670.000 |
+| Ticket promedio aproximado | 15.216.389 |
+
+La moneda no se especifica en el dataset. Los datos son sintéticos; no se declara margen real porque no existe costo de compra.
+
+## Reproducción
+
+- **Power BI Desktop:** abrir los `.pbix` y comprobar las medidas/segmentadores; si se actualizan fuentes locales, puede ser necesario cambiar rutas.
+- **Python/Jupyter:** instalar `pip install -r requirements.txt`; el notebook genera la estructura a partir del CSV transformado.
+- **RLS:** las reglas se pueden probar en Desktop mediante `Modelado → Ver como`. La asignación real de usuarios requeriría publicarlo y configurar los roles en el servicio.
+
+**Documentación adicional del repositorio:** [Resumen técnico](Documentacion/Resumen_Proyecto.md) · [Guía de revisión](Documentacion/GUIA_ENTREGA.md).
+
+*Entrega académica — diciembre de 2026.*
