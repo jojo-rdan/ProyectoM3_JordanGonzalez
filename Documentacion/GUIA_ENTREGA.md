@@ -25,4 +25,4 @@ No se necesita `Avance_1_2.pbix`: es una copia intermedia del modelo y duplicar�
 - La moneda y el margen contable no están definidos por el dataset. No se afirma beneficio neto real.
 - No publicar contraseñas, tokens ni archivos `.env`.
 
-**Publicación:** los archivos binarios se agregan a través de **Add file → Upload files** de GitHub, arrastrando las carpetas del paquete de entrega y confirmando el commit.
+**Publicación:** los archivos `.pbix`, `.xlsx`, `.png`, el notebook y la documentación ya están versionados en GitHub. La entrega se revisa desde la rama `master`.
