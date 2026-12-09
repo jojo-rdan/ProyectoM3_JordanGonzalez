@@ -41,7 +41,7 @@ Este repositorio es respaldo del proyecto y contiene los entregables principales
 | 2 · Python y modelo relacional | [Notebook](Avances/Avance_2/Avance_2_Modelo_Relacional.ipynb) · [Excel de siete tablas](Avances/Avance_2/modeloVentas.xlsx) · [Diagrama ER](Avances/Avance_2/Diagrama_ER_TechCore.png) |
 | 3 · Dashboard de Power BI | [PBIX final](Avances/Avance_3/Avance_3_Dashboard_PowerBI.pbix) |
 
-Los **CSV y documentos PDF exigidos por la consigna están en Google Drive**. La carpeta de Drive es la referencia completa para el docente.
+Los **CSV exigidos por la consigna están en Google Drive**. Los dos documentos PDF también están [en el repositorio](Documentacion/README.pdf) y [aquí](Documentacion/Conclusiones_Recomendaciones.pdf). La carpeta de Drive es la referencia completa para el docente.
 
 ## Objetivo y métodos
 
