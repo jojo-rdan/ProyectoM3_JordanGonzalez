@@ -8,8 +8,6 @@
 - `Avance_2/Diagrama_ER_TechCore.png`: PK, FK y cardinalidades.
 - `Avance_3/Avance_3_Dashboard_Interactivo.pbix`: panel final.
 
-No se necesita `Avance_1_2.pbix`: es una copia intermedia del modelo y duplicaría archivos.
-
 ## Comprobaciones
 
 1. Verificar que el Excel contiene Facturas, DetalleFacturas, Productos, Clientes, Sucursales, Ciudades y Vendedores.
